@@ -1,0 +1,25 @@
+#body {
+    padding-top: 100px;
+    margin: 0;
+}
+
+#body .products {
+    text-align: center;
+}
+
+#body .products h1 {
+    font-size: 60px;
+    font-family: serif;
+}
+
+.container-fluid.c1 {
+    border: 1px solid #4d4d4d;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px 10px;
+    margin: 40px 0;
+}
+
+.c-container {
+    text-align: center;
+}

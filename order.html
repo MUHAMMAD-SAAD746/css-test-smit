@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="order.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" id="nav-bar">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Funky Shoe</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="product.html">product</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="order.html">order</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">contact</a>
+                    </li>
+                </ul>
+                <form class="d-flex ms-auto" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <a href="order.html" class="btn btn-outline-success place-order" type="submit">Place Order</a>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid" id="body">
+        <h1>Order Details</h1>
+        <div class="container">
+            <table>
+                <tr>
+                    <th>Products</th>
+                    <th>Quantity</th>
+                    <th>Total Price</th>
+                </tr>
+                <tr>
+                    <td class="img-cell">
+                        <img src="./assets/images/1.jpg" alt="">
+                    </td>
+                    <td>TWO</td>
+                    <td>Rs: 8999</td>
+                </tr>
+                <tr>
+                    <td class="img-cell">
+                        <img src="./assets/images/2.jpg" alt="">
+                    </td>
+                    <td>THREE</td>
+                    <td>Rs: 14999</td>
+                </tr>
+                <tr>
+                    <td colspan="3" class="form-section">
+                        <form action="">
+                            <div class="form-row">
+                                <label for="name">Name:</label>
+                                <input type="text" id="name" name="name">
+
+                                <label for="payment">Payment Method:</label>
+                                <select id="payment" name="payment">
+                                    <option value="cod">Cash on Delivery</option>
+                                    <option value="easypaisa">Easypaisa</option>
+                                    <option value="jazzcash">JazzCash</option>
+                                    <option value="card">Bank Transfer</option>
+                                </select>
+                            </div>
+
+                            <br><br>
+
+                            <label for="address">Enter Your Address:</label><br>
+                            <textarea name="address" id="address" rows="3" cols="30"></textarea>
+                            <br><br>
+
+                            <input type="submit" value="Submit Order">
+                        </form>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <footer class="container-fluid">
+        <div class="row">
+            <div class="col-lg-6">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="product.html">Product</a></li>
+                    <li><a href="order.html">Order</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-6 right-column">
+                <p>follow our social media accounts</p>
+                <ul>
+                    <li>
+                        <a href="https://www.linkedin.com/in/muhammad-saad-2b7b95370/"><i class="bi bi-linkedin"></i>LinkedIn</a>
+                        <a href="https://github.com/MUHAMMAD-SAAD746"><i class="bi bi-github"></i>GitHub</a>
+                        <a href=""><i class="bi bi-instagram"></i>Instagram</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="container-fluid py-3 copy">
+            <p>&copy; 2025 Muhammad Saad . All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

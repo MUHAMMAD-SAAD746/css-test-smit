@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#body {
+    background-color: #dfdfdf;
+    padding: 0;
+}
+
+#nav-bar {
+    background-color: #1d1d1d !important;
+    padding: 5px 100px;
+    width: 100% !important;
+    position: fixed;
+    z-index: 100;
+}
+
+#nav-bar .nav-link {
+    color: #fff;
+}
+
+#nav-bar .place-order {
+    width: 200px;
+}
+
+.navbar-brand {
+    color: #fff;
+    font-size: 30px;
+    margin-right: 50px;
+}
+
+.nav-link.active {
+    color: #e5e515 !important;
+}
+
+.navbar-brand:hover, .navbar-brand:focus {
+    color: #fff;
+}
+
+#carouselExample div img {
+    height: 800px;
+}
+
+.card img {
+    height: 300px;
+    width: 100%;
+    display: block;
+    margin: 0 auto;
+} 
+
+.card {
+    padding: 20px 20px 5px;
+    width: 20.5rem;
+    margin-top: 40px;
+    transition: 0.4s;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.4);
+}
+
+.card:hover {
+    transform: scale(1.1);
+}
+
+
+.card .card-body {
+    padding-left: 0;
+}
+
+.card .card-body .btn-primary {
+    display: block;
+    margin: 30px auto 0;
+}
+
+.card-container {
+    padding-bottom: 50px;
+}
+
+.featured-products {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.featured-products h1 {
+    font-family: serif;
+    font-size: 60px;
+    color: #000;
+}
+
+footer.container-fluid {
+    background-color: #1d1d1d;
+    padding: 50px 140px;
+}
+
+footer.container-fluid .col-lg-6 {
+    padding: 0;
+}
+
+footer.container-fluid ul {
+    list-style: none;
+    padding: 0;
+}
+
+footer.container-fluid ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+footer.container-fluid ul li {
+    margin-bottom: 10px;
+}
+
+.right-column {
+    text-align: right;
+}
+
+.right-column p {
+    color: #fff;
+    text-transform: capitalize;
+    font-size: 20px;
+}
+
+.right-column ul li i {
+    margin-left: 15px;
+    margin-right: 7px;
+}
+
+footer hr {
+    color: #fff;
+    width: 100%;
+}
+
+footer .copy {
+    text-align: center;
+    background-color: #1d1d1d;
+    color: #fff;
+}
